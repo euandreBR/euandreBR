@@ -1,20 +1,40 @@
-# Hello! I’m André
+# Hey, I'm André! 👋
 
-I am a developer in training, building my journey in technology.
+## Developer in Training | Aspiring Software Developer
 
-Right now, I am focused on learning to program, building practical projects, and honing my software development skills.
+I'm starting my journey in technology and software development, focused on mastering programming fundamentals, exploring web development, and building practical projects to sharpen my skills.
 
-## 🚀 Currently studying
+---
 
-- Programming logic
-- Fundamentals of web development
-- Git and GitHub
+## 🚀 About Me
 
-## 💻 Projects
+- Learning programming logic and modern web development.
+- Building my first practical applications from scratch.
+- Strengthening my problem-solving skills every day.
+- Working toward becoming a professional software developer.
 
-New projects will be available here soon!
+## 🛠️ Currently Learning
 
-## 🎯 Goals
+- Programming Logic
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
 
-- Develop my own projects
-- Enhance my technical skills
+## 📂 Featured Projects
+
+I'm actively working on my first projects.
+
+## 🎯 My Goals
+
+- Build useful, real-world applications.
+- Write clean, readable, and well-organized code.
+- Keep exploring new technologies and tools.
+- Grow a solid developer portfolio.
+- Continuously evolve as a software developer.
+
+---
+
+## 📫 Let's Connect
+
+- **GitHub:** [@euandreBR](https://github.com/euandreBR)
