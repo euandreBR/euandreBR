@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello! I’m André
 
-<!--
-**euandreBR/euandreBR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a developer in training, building my journey in technology.
 
-Here are some ideas to get you started:
+Right now, I am focused on learning to program, building practical projects, and honing my software development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently studying
+
+- Programming logic
+- Fundamentals of web development
+- Git and GitHub
+
+## 💻 Projects
+
+New projects will be available here soon!
+
+## 🎯 Goals
+
+- Develop my own projects
+- Enhance my technical skills
